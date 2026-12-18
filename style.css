@@ -1,0 +1,52 @@
+body{
+	background-image:url(winterbg.jpg);
+	font-family:Arial;
+	text-align:left;
+}
+
+h1{
+	background-color:crimson;
+	color:white;
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2{
+	background-color:crimson;
+	color:white;
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+}
+
+h3{
+	background-color:crimson;
+	color:white;
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a{
+  font-size:18px;
+  color:crimson;
+}
+
+a:hover{
+	color:white;
+	background-color:mediumturquoise;
+}
+
+
+.top{
+	background-color:crimson;
+
+}
+
+.bottom{
+	background-color:mediumturquoise;
+
+}
